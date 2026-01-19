@@ -1,0 +1,10 @@
+version: "3.8"
+
+services:
+  kinesalite:
+    image: instructure/kinesalite:latest
+    container_name: kinesalite
+    ports:
+      - "4567:4567"
+    command: >
+      /bin/sh -c "kinesalite --port 4567"
